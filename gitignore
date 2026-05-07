@@ -1,0 +1,43 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual Environments ──────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Secrets ───────────────────────────────────
+.env
+
+# ── IDEs ──────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS Files ──────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & Cache ──────────────────────────────
+*.log
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ── Flask ─────────────────────────────────────
+instance/
+flask_session/
